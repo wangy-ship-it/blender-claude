@@ -7,6 +7,12 @@ and Blender.
 
 [Download the full 60-second video (1080x1920 MP4, 102 MB)](https://github.com/wangy-ship-it/blender-claude/releases/download/v1.0/trajan_vertical_1080x1920.mp4)
 
+## The model
+
+[Download the Blender file](https://github.com/wangy-ship-it/blender-claude/releases/download/v1.0/trajan_column.blend) (1.4 GB, textures included). Made with Blender 5.1. The mesh is
+very dense, so expect it to be slow on a computer with little memory. For non-commercial use, as the
+relief was estimated with a non-commercially licensed depth model.
+
 ## How it works
 
 Photos of plaster casts are straightened into flat panels, a depth model estimates the relief,
